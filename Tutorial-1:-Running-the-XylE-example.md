@@ -109,10 +109,17 @@ Global plots that show global trends across all peptides are housed in the `Glob
 - `Advanced` - for Woods/Volcano/statistical plots
 - `Molecular graphics` - for exporting results to molecular graphics
 
-
 ![main_global](https://user-images.githubusercontent.com/25254365/194913125-59697dca-238a-4a35-9ea2-00548527ac6d.svg)
 
+#### Coverage plots
+The purpose of coverage plots is to demonstrate experimental peptide coverage across the full protein length, as this in itself is an important description of an HDX experiment (users may be using this facility to compare digestion enzyme trials for workflow optimisation for example). 
 
+Coverage plots come in several flavours in Deuteros and the configuration options are spread across `Plot type` and `Data type` dropdown. `Plot type` options include plotting coverage-style data for `States A/B`, either `State A` or `State B` as well as `Common` which show only peptides common between two states, or `Comparative` which shows both states condensed into a single plot. 
 
+Options such as `Peptides`, `Border`, `Spacing` and `Thickness` are for controlling some visual elements, such as whether to draw borders around each peptide, or increase the spacing between them. 
+
+An example of a `Redundancy` plot for `States A/B`:
+
+![global_coverage_redundancy_AB](https://user-images.githubusercontent.com/25254365/194916177-7b7dc265-1b3c-4223-883f-7ea67f84d047.png)
 
 
