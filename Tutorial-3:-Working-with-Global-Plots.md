@@ -1,0 +1,64 @@
+### Global Plots
+
+Global plots that show global trends across all peptides are housed in the `Global Plots` tab which has three main sections:
+- `Coverage` - for plotting coverage/redundancy/barcode plots
+- `Advanced` - for Woods/Volcano/statistical plots
+- `Molecular graphics` - for exporting results to molecular graphics
+
+![main_global](https://user-images.githubusercontent.com/25254365/194913125-59697dca-238a-4a35-9ea2-00548527ac6d.svg)
+
+#### Coverage Plots
+The purpose of coverage plots is to demonstrate experimental peptide coverage across the full protein length, as this in itself is an important description of an HDX experiment (users may be using this facility to compare digestion enzyme trials for workflow optimisation for example). 
+
+Coverage plots come in several flavours in Deuteros and the configuration options are spread across `Plot type` and `Data type` dropdown. `Plot type` options include plotting coverage-style data for `States A/B`, either `State A` or `State B` as well as `Common` which show only peptides common between two states, or `Comparative` which shows both states condensed into a single plot. 
+
+Options such as `Peptides`, `Border`, `Spacing` and `Thickness` are for controlling some visual elements, such as whether to draw borders around each peptide, or increase the spacing between them. 
+
+##### Coverage Plot
+`Plot type`: `States A/B`, `Data type`: `Coverage`
+![global_coverage_coverage_AB](https://user-images.githubusercontent.com/25254365/194917380-d9d35bec-a42c-4658-ad8c-9f46ee4240f6.png)
+
+The coverage plot shows the range of each peptide as well as how well an area is covered by the experiment. Areas that are not resolved by the experiment are shown in grey. 
+
+##### Redundancy Plot
+`Plot type`: `States A/B`, `Data type`: `Redundancy`
+
+![global_coverage_redundancy_AB](https://user-images.githubusercontent.com/25254365/194916177-7b7dc265-1b3c-4223-883f-7ea67f84d047.png)
+
+The redundancy plot expands on the coverage plot, by using a colour gradient to represent redundancy. Areas depicted in yellow are those most covered by peptides, while blue areas are covered by few. 
+
+##### Barcode Plot
+`Plot type`: `States A/B`, `Data type`: `Barcode DU`
+![global_coverage_barcode_AB](https://user-images.githubusercontent.com/25254365/194917777-3b383949-1c36-4169-8b19-cef7d7ea955f.png)
+
+Barcode plots are interactive plots that use either Deuterium Uptake `DU` or Relative Uptake `RU` data. The top panel of the barcode plot displays the mean uptake for `State A` while the bottom panel displays mean differential uptake between the two states. The colour gradient indicates the change in deuteration level as a function of time (y-axis), for each residue position (x-axis). Although the numbers appear crowded, the plot is interactive and hovering over the barcode cells will spawn tooltips that show additional information about the residue. 
+
+##### Common & Comparative
+`Plot type`: `Common`, `Data type`: `Redundancy`
+![global_coverage_common](https://user-images.githubusercontent.com/25254365/194918600-833049ca-17a6-4098-97b5-ef1d4cfba6d7.png)
+
+The `common` plot type displays either simple binary coverage or redundancy data. Only peptides that are common between the two states are displayed.
+
+`Plot type`: `Comparative`
+![global_coverage_comparative](https://user-images.githubusercontent.com/25254365/194918625-9921c139-60a2-43e3-981b-cfed27ac6d1c.png)
+
+The `comparative` plot displays the union of peptides across both states, while using blue/pink/orange to indicate if a peptide is only in `State A`, `State B` or found in both. 
+
+### Advanced Plots
+
+Advanced plots consist of some of the main plot types of Deuteros. Central to this section are the `Woods` and `Volcano` plots which allow a global view of the differential uptake experiment as well as applied statistics. 
+
+The main configuration of the `advanced plot` section is the `Peptide` dropdown menu where users can select to use either the `peptide` linear model or the `hybrid` statistical test (Hageman & Weis, 2018) which uses a two-pronged approach to evaluate significance. 
+
+##### Woods Plot
+`Statistics`: `Peptide`, `Plot type`: `Woods Differential`
+![global_advanced_woods_peptide](https://user-images.githubusercontent.com/25254365/194919970-8ea2c99d-bb3e-44bc-b5ee-8598a9193d4c.png)
+
+The `Woods plot` displays on its x-axis the residue numbers, and y-axis the signed differential uptake (±ΔDU). Each peptide is represented by a variable length bar that demarcates the peptide length and limits, and its vertical height represents the ΔDU magnitude.
+
+In a Deuteros `Woods plot`, colours are used to indicate whether peptides are 'protected', 'deprotected' or exhibit no statistical difference between the two states. `Protected` and `deprotected` denote whether peptides have a statistically significant difference in uptake in `State B` compared to `State A`, and whether that difference lead to a negative change, i.e., the region of the peptide exhibits a lowered deuterium uptake following the perturbation in `State B` compared to `State A` and was `protected` against deuterium exchange, and vice versa. Repeated peptides in the same region, showing a repeated and statistically significant change in ΔDU can be interpreted as a meaningful result. 
+
+The `Peptide` significance test uses multiple regression to fit deuterium uptake kinetics to a linear model. It is applied per-peptide in contrast to the `Hybrid` method. The significance of comparisons are additionally FDR-corrected using the Benjamini-Hochberg procedure. Details of the method are described in the [Deuteros 2.0 publication](https://academic.oup.com/bioinformatics/article/37/2/270/5877424).
+
+
+
