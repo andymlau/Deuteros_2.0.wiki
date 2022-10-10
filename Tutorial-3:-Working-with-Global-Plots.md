@@ -76,4 +76,9 @@ Significance is demarcated by dashed lines on both axes. Peptides which are desi
 
 Both the `volcano plot` and `woods plot` display the same data and hence the `volcano plot` is inherently better suited to display as it shows both axes that are used for determining significance.
 
+## Butterfly Plot
+`Statistics`: `Hybrid`, `Plot type`: `Butterfly Differential`
+
+The butterfly plot is another differential plot style that was inherited from DynamX. `State A` and `State B` are reflected along the horizontal axis and each exposure level is traced out using a continuous line. The x-axis displays the peptide index, i.e. an ordered list of peptides that do not show identity or range in contrast to the other two plot styles. 
+
 
