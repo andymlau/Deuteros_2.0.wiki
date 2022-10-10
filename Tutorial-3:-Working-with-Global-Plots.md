@@ -67,11 +67,13 @@ Using the `hybrid` test adds a pair of dashed lines centered on a ΔDU of 0 that
 
 In addition to the threshold value, the `Hybrid` test uses a second Welch's t-test to evaluate significance at the specified `alpha`. Only peptides which pass both criteria are displayed in red/`deprotected` or blue/`protected` coloration.
 
+## Volcano Plot
+`Statistics`: `Hybrid`, `Plot type`: `Woods Differential`
 
+Similar to the `woods plot`, each datapoint of the `volcano plot` represents a single peptide in the differential comparison. Along the x-axis is the signed ΔDU magnitude and along the y-axis is the $log_{10}(p)$ probability value which describes the likelihood of significance being down to chance. 
 
+Significance is demarcated by dashed lines on both axes. Peptides which are designated as `protected` and `deprotected` are those found outside the dashed lines based on both statistical criterion. 
 
-
-
-
+Both the `volcano plot` and `woods plot` display the same data and hence the `volcano plot` is inherently better suited to display as it shows both axes that are used for determining significance.
 
 
