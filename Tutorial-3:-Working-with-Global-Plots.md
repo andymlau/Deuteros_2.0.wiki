@@ -65,7 +65,10 @@ Woods plots are available under both the `Peptide` and `Hybrid` test modes, howe
 
 Using the `hybrid` test adds a pair of dashed lines centered on a ΔDU of 0 that demarcate the confidence intervals for the selected confidence level. The confidence level can be changed using the `alpha` dropdown menu. An `alpha` of 0.01 translates to a confidence level of 99% and can be calculated using $confidence = (1 - \alpha) * 100$. The header of each subplot additionally shows the calculated significant threshold in Daltons, for each timepoint. A threshold of 0.27 Da indicates that a significant change in uptake between the two states must exceed this threshold value in uptake. 
 
-In addition to the threshold value, the `Hybrid` test uses a second Welch's t-test to evaluate significance. Only peptides which pass both criteria are displayed in red/`deprotected` or blue/`protected` coloration.
+In addition to the threshold value, the `Hybrid` test uses a second Welch's t-test to evaluate significance at the specified `alpha`. Only peptides which pass both criteria are displayed in red/`deprotected` or blue/`protected` coloration.
+
+
+
 
 
 
