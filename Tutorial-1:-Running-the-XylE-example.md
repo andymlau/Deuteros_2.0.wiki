@@ -160,6 +160,9 @@ The main configuration of the `advanced plot` section is the `Peptide` dropdown 
 
 The `Woods plot` displays on its x-axis the residue numbers, and y-axis the signed differential uptake (±ΔDU). Each peptide is represented by a variable length bar that demarcates the peptide length and limits, and its vertical height represents the ΔDU magnitude.
 
-In a Deuteros `Woods plot`, colours are used to indicate whether peptides are 'protected', 'deprotected' or exhibit no statistical difference between the two states. `Protected` and `deprotected` denote whether peptides have a statistically significant difference in uptake in `State B` compared to `State A`, and whether that difference lead to a negative change, i.e., the region of the peptide exhibits a lowered deuterium uptake following the perturbation in `State B` compared to `State A` and was `protected` against deuterium exchange. 
+In a Deuteros `Woods plot`, colours are used to indicate whether peptides are 'protected', 'deprotected' or exhibit no statistical difference between the two states. `Protected` and `deprotected` denote whether peptides have a statistically significant difference in uptake in `State B` compared to `State A`, and whether that difference lead to a negative change, i.e., the region of the peptide exhibits a lowered deuterium uptake following the perturbation in `State B` compared to `State A` and was `protected` against deuterium exchange, and vice versa. Repeated peptides in the same region, showing a repeated and statistically significant change in ΔDU can be interpreted as a meaningful result. 
+
+The `Peptide` significance test uses multiple regression to fit deuterium uptake kinetics to a linear model. It is applied per-peptide in contrast to the `Hybrid` method. The significance of comparisons are additionally FDR-corrected using the Benjamini-Hochberg procedure. Details of the method are described in the [Deuteros 2.0 publication](https://academic.oup.com/bioinformatics/article/37/2/270/5877424).
+
 
 
