@@ -46,7 +46,7 @@ The `comparative` plot displays the union of peptides across both states, while 
 
 Advanced plots consist of some of the main plot types of Deuteros. Central to this section are the `Woods` and `Volcano` plots which allow a global view of the differential uptake experiment as well as applied statistics. 
 
-The main configuration of the `advanced plot` section is the `Peptide` dropdown menu where users can select to use either the `peptide` linear model or the `hybrid` statistical test (Hageman & Weis, 2018) which uses a two-pronged approach to evaluate significance. 
+The main configuration of the `advanced plot` section is the `Peptide` dropdown menu where users can select to use either the `peptide` linear model or the `hybrid` statistical test (Hageman & Weis, 2018) which uses a two-pronged approach to evaluate significance. Choosing either `peptide` or `hybrid` will affect the underlying data and peptide classification, while choosing the `plot type` will only affect visualisation.
 
 ## Woods Plot
 `Statistics`: `Peptide`, `Plot type`: `Woods Differential`
@@ -69,6 +69,7 @@ In addition to the threshold value, the `Hybrid` test uses a second Welch's t-te
 
 ## Volcano Plot
 `Statistics`: `Hybrid`, `Plot type`: `Woods Differential`
+![global_advanced_hybrid_volcano](https://user-images.githubusercontent.com/25254365/194949832-5efcdac1-9b8a-45eb-afaf-e1067d1b2897.png)
 
 Similar to the `woods plot`, each datapoint of the `volcano plot` represents a single peptide in the differential comparison. Along the x-axis is the signed ΔDU magnitude and along the y-axis is the $log_{10}(p)$ probability value which describes the likelihood of significance being down to chance. 
 
@@ -78,7 +79,34 @@ Both the `volcano plot` and `woods plot` display the same data and hence the `vo
 
 ## Butterfly Plot
 `Statistics`: `Hybrid`, `Plot type`: `Butterfly Differential`
+![global_advanced_hybrid_butterfly](https://user-images.githubusercontent.com/25254365/194949843-0fdd041d-ef13-412e-8b15-533d7ed56221.png)
 
-The butterfly plot is another differential plot style that was inherited from DynamX. `State A` and `State B` are reflected along the horizontal axis and each exposure level is traced out using a continuous line. The x-axis displays the peptide index, i.e. an ordered list of peptides that do not show identity or range in contrast to the other two plot styles. 
+The butterfly plot is another differential plot style that was inherited from DynamX. `State A` and `State B` are reflected along the horizontal axis and each exposure level is traced out using a continuous line. The x-axis displays the peptide index, i.e. an ordered list of peptides that do not show identity or range in contrast to the other two plot styles. Like the `Woods plot`, a dashed line about 0 demarcates the intervals for the selected confidence level.
+
+## Plots without statistics
+
+A number of plotting styles are also available for non-statistically treated data. These are available under `plot type` when `Statistics` is set to `None`. These are different variations of `woods` and `butterfly` plots which display either single or differential states on their respective axes, without applying coloration for significance classification. 
+
+## Highlighting regions
+
+The `Highlight` text box allows users to highlight specific regions of plots. This is available for `Woods` plots only, as this is the only plot type that uses residue numbering along the x-axis. This is useful for displaying areas significant to the perturbed state, or to highlight transmembrane regions in membrane proteins for example. 
+
+To highlight a range of residues, enter into the text box the lower and upper residue values delimited using a dash `-`: 
+```
+100-200
+```
+The highlight facility also supports multiple ranges - to do this, separate the ranges using commas `,`:
+```
+100-200,300-400
+```
+
+![global_advanced_highlighting](https://user-images.githubusercontent.com/25254365/194950912-5675f03a-3ee5-4e11-add3-6e690b7ff443.png)
+
+To highlight a single residue, enter the residue number as a range around the intended residue. This is due to a single residue being usually too thin to see as a single line. For example, to highlight residue 397 which is the mutant residue in the XylE dataset, enter `395-399` (397±2 residues):
+
+![global_advanced_highlighting_397](https://user-images.githubusercontent.com/25254365/194951429-ba9630c1-f72e-441c-958a-e7eb472f0138.png)
+
+To learn more about exporting data to molecular graphics such as PyMOL, follow the next tutorial [here](https://github.com/andymlau/Deuteros_2.0/wiki/Tutorial-5:-Exporting-to-Molecular-Graphics).
+
 
 
