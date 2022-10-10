@@ -5,7 +5,7 @@ The main interface of Deuteros consists of three main sections:
 
 ![main_overlay](https://user-images.githubusercontent.com/25254365/194899121-949a4413-ca22-4a62-85d4-83249575e58a.svg)
 
-#### Data Import
+#Data Import box
 
 The `Data Import` box handles the import of data into Deuteros, as well as allowing the user to select experimental states to compare and visualise. 
 
