@@ -100,7 +100,17 @@ The `significance` column shows the level of significance which is represented b
 - `*` : ≥95% significance
 - `**` : ≥98% significance
 - `***` : ≥99% significance
-- `***` : ≥99.9% significance
+- `****` : ≥99.9% significance
+
+### Global Plots
+
+Global plots that show global trends across all peptides are housed in the `Global Plots` tab which has three main sections:
+- `Coverage` - for plotting coverage/redundancy/barcode plots
+- `Advanced` - for Woods/Volcano/statistical plots
+- `Molecular graphics` - for exporting results to molecular graphics
+
+
+![main_global](https://user-images.githubusercontent.com/25254365/194913125-59697dca-238a-4a35-9ea2-00548527ac6d.svg)
 
 
 
