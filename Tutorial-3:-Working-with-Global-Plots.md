@@ -106,7 +106,7 @@ To highlight a single residue, enter the residue number as a range around the in
 
 ![global_advanced_highlighting_397](https://user-images.githubusercontent.com/25254365/194951429-ba9630c1-f72e-441c-958a-e7eb472f0138.png)
 
-To learn more about exporting data to molecular graphics such as PyMOL, follow the next tutorial [here](https://github.com/andymlau/Deuteros_2.0/wiki/Tutorial-5:-Exporting-to-Molecular-Graphics).
+To learn more about exporting data to molecular graphics such as PyMOL, follow the next tutorial [here](https://github.com/andymlau/Deuteros_2.0/wiki/Tutorial-4:-Exporting-to-Molecular-Graphics).
 
 
 
