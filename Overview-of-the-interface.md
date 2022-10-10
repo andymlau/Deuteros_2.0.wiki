@@ -5,7 +5,7 @@ The main interface of Deuteros consists of three main sections:
 
 ![main_overlay](https://user-images.githubusercontent.com/25254365/194899121-949a4413-ca22-4a62-85d4-83249575e58a.svg)
 
-#Data Import box
+## Data Import box
 
 The `Data Import` box handles the import of data into Deuteros, as well as allowing the user to select experimental states to compare and visualise. 
 
@@ -21,3 +21,12 @@ For most analysis, the user will need to interact with 5 points:
 - The `Import` button which should be pressed after finalising any setting changes in the `Data Import` box. 
 
 **Note**: The `BX Correction` and `Deuterium (%)` menus are only required for back exchange correction (requires additional data). Check the back exchange tutorial for more information.
+
+## Data tabs
+
+XX
+
+
+## Main Panel
+
+The main panel in the main GUI window is for displaying peptide uptakes and generating `kinetics plots`. Continue to [Tutorial 2](https://github.com/andymlau/Deuteros_2.0/wiki/Tutorial-2:-Working-with-Kinetics-Plots) to learn how `kinetics plots` work.
