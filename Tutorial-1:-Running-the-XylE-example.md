@@ -118,8 +118,37 @@ Coverage plots come in several flavours in Deuteros and the configuration option
 
 Options such as `Peptides`, `Border`, `Spacing` and `Thickness` are for controlling some visual elements, such as whether to draw borders around each peptide, or increase the spacing between them. 
 
-An example of a `Redundancy` plot for `States A/B`:
+##### Coverage Plot
+`Plot type`: `States A/B`, `Data type`: `Coverage`
+![global_coverage_coverage_AB](https://user-images.githubusercontent.com/25254365/194917380-d9d35bec-a42c-4658-ad8c-9f46ee4240f6.png)
+
+The coverage plot shows the range of each peptide as well as how well an area is covered by the experiment. Areas that are not resolved by the experiment are shown in grey. 
+
+##### Redundancy Plot
+`Plot type`: `States A/B`, `Data type`: `Redundancy`
 
 ![global_coverage_redundancy_AB](https://user-images.githubusercontent.com/25254365/194916177-7b7dc265-1b3c-4223-883f-7ea67f84d047.png)
+
+The redundancy plot expands on the coverage plot, by using a colour gradient to represent redundancy. Areas depicted in yellow are those most covered by peptides, while blue areas are covered by few. 
+
+##### Barcode Plot
+`Plot type`: `States A/B`, `Data type`: `Barcode DU`
+![global_coverage_barcode_AB](https://user-images.githubusercontent.com/25254365/194917777-3b383949-1c36-4169-8b19-cef7d7ea955f.png)
+
+Barcode plots are interactive plots that use either Deuterium Uptake `DU` or Relative Uptake `RU` data. The top panel of the barcode plot displays the mean uptake for `State A` while the bottom panel displays mean differential uptake between the two states. The colour gradient indicates the change in deuteration level as a function of time (y-axis), for each residue position (x-axis). Although the numbers appear crowded, the plot is interactive and hovering over the barcode cells will spawn tooltips that show additional information about the residue. 
+
+##### Common & Comparative
+`Plot type`: `Common`, `Data type`: `Redundancy`
+![global_coverage_common](https://user-images.githubusercontent.com/25254365/194918600-833049ca-17a6-4098-97b5-ef1d4cfba6d7.png)
+
+The `common` plot type displays either simple binary coverage or redundancy data. Only peptides that are common between the two states are displayed.
+
+`Plot type`: `Comparative`
+![global_coverage_comparative](https://user-images.githubusercontent.com/25254365/194918625-9921c139-60a2-43e3-981b-cfed27ac6d1c.png)
+
+The `comparative` plot displays the union of peptides across both states, while using blue/pink/orange to indicate if a peptide is only in `State A`, `State B` or found in both. 
+
+
+
 
 
