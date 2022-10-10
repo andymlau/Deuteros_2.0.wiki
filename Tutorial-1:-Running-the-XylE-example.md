@@ -111,7 +111,7 @@ Global plots that show global trends across all peptides are housed in the `Glob
 
 ![main_global](https://user-images.githubusercontent.com/25254365/194913125-59697dca-238a-4a35-9ea2-00548527ac6d.svg)
 
-#### Coverage plots
+#### Coverage Plots
 The purpose of coverage plots is to demonstrate experimental peptide coverage across the full protein length, as this in itself is an important description of an HDX experiment (users may be using this facility to compare digestion enzyme trials for workflow optimisation for example). 
 
 Coverage plots come in several flavours in Deuteros and the configuration options are spread across `Plot type` and `Data type` dropdown. `Plot type` options include plotting coverage-style data for `States A/B`, either `State A` or `State B` as well as `Common` which show only peptides common between two states, or `Comparative` which shows both states condensed into a single plot. 
@@ -148,7 +148,18 @@ The `common` plot type displays either simple binary coverage or redundancy data
 
 The `comparative` plot displays the union of peptides across both states, while using blue/pink/orange to indicate if a peptide is only in `State A`, `State B` or found in both. 
 
+### Advanced Plots
 
+Advanced plots consist of some of the main plot types of Deuteros. Central to this section are the `Woods` and `Volcano` plots which allow a global view of the differential uptake experiment as well as applied statistics. 
 
+The main configuration of the `advanced plot` section is the `Peptide` dropdown menu where users can select to use either the `peptide` linear model or the `hybrid` statistical test (Hageman & Weis, 2018) which uses a two-pronged approach to evaluate significance. 
+
+##### Woods Plot
+`Statistics`: `Peptide`, `Plot type`: `Woods Differential`
+![global_advanced_woods_peptide](https://user-images.githubusercontent.com/25254365/194919970-8ea2c99d-bb3e-44bc-b5ee-8598a9193d4c.png)
+
+The `Woods plot` displays on its x-axis the residue numbers, and y-axis the signed differential uptake (±ΔDU). Each peptide is represented by a variable length bar that demarcates the peptide length and limits, and its vertical height represents the ΔDU magnitude.
+
+In a Deuteros `Woods plot`, colours are used to indicate whether peptides are 'protected', 'deprotected' or exhibit no statistical difference between the two states. `Protected` and `deprotected` denote whether peptides have a statistically significant difference in uptake in `State B` compared to `State A`, and whether that difference lead to a negative change, i.e., the region of the peptide exhibits a lowered deuterium uptake following the perturbation in `State B` compared to `State A` and was `protected` against deuterium exchange. 
 
 
