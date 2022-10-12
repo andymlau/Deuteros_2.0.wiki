@@ -22,3 +22,28 @@ To apply the correction to `State A` and `State B` peptides, we calculate each p
 
 $DU^{\prime} = \frac{m - m_{0}}{m_{100} - m_{0}} \times N$
 
+### Example: Running the back exchange example file
+
+1. Import the `back_exchange_example.csv` using the below settings and press import:
+
+![back_exchange_import](https://user-images.githubusercontent.com/25254365/195305281-cda93a15-93f1-47af-b5d2-e48fa4a21c38.png)
+
+Note: although there are two dropdown menus for `BX Correction`, the same `Control` state should be set for both `State A` and `State B`. 
+
+A warning dialog box is displayed should any peptides in `State A` or `State B` not be found in the `Control` state, and thus cannot be corrected. Removed peptides can be found in the data table tab in the `BX: Non-corrected` table.
+
+![back_exchange_warning](https://user-images.githubusercontent.com/25254365/195306665-8967dd21-d387-4be8-b4af-e213e07dc395.png)
+
+2. The first bit of analysis output after import is in the top-right summary box which shows the average and interquartile range of back exchange over the dataset:
+
+```
+Back-exchange (mean / IQR): 37.6% / 8.0%
+```
+
+3. Clicking on a peptide in the peptide tree will display the kinetics plot for the peptide. The legend in the top-left of the plot shows the back exchange percentage calculated for the peptide. 
+
+![back_exchange_kinetics_legend](https://user-images.githubusercontent.com/25254365/195307004-8bfcde67-9fdd-4118-baad-b68139efbfb3.png)
+
+All subsequent analysis in the rest of Deuteros, e.g. coverage and global plots, will also use the corrected uptake values. 
+
+
