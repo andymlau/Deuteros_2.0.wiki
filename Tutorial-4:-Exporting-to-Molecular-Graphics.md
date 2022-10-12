@@ -1,17 +1,17 @@
-## Overview
+# Overview
 
 Exporting data to molecular graphics programs is easy with Deuteros and we support export to PyMOL and Chimera. 
 
 The way this works is that the data within Deuteros is formatted into either a PyMOL `.pml` file or Chimera `.py` file that performs the formatting of molecular graphics to help users visualise their data on structures.
 
 
-### Beware of PDB numbering..
+## Beware of PDB numbering
 
 Before using this facility however, it is worth noting that users should be familiar with how residues are numbered within structure files such as PDBs before using this facility. Residues in PDBs do not necessarily start at index 1 in structure files, and the same residues in the same proteins may have different numberings - all of this is dependent on the authors depositing structures and that is also to say that there is no mechanism in place to use consistent numbering schemes. Typically crystallographers will inherit the numbering of the sequence used for crystallisation, however this is also complicated by the presence of N-terminal tags, or missing residues, or mutant proteins which introduce inconsistencies between different depositions of the _same_ protein. 
 
 Why is this worth mentioning? The availability of solved structures for some targets may mean that multiple PDBs are available. Deuteros exports residue numbers which it inherits from the DynamX cluster file - values that are "set in stone" very early on in the HDX workflow and are non-trivial to change later on. As residue numberings in different PDBs might be inconsistent with one another, applying the same HDX data to different structures will lead to different and most likely _wrong_ interpretations - something that we are keen for users to avoid doing. 
 
-### Before starting
+## Before starting
 
 We recommend that users perform a sequence numbering check before using Deuteros's molecular graphics export feature.
 
@@ -25,7 +25,7 @@ The alignment result for the mutant XylE (E397Q) sequence and PDB sequence (4GBY
 
 If there are discrepancies between the ordering of the two sequences, you will need to manually edit either of the two files (HDX sequence or PDB sequence) to match (usually the latter is easier to edit). (If editing the PDB sequence, this can be done using software such as PyMOL's `resv` command)
 
-### Visualisation in PyMOL
+## Visualisation in PyMOL
 
 The `Export to Molecular Graphics` panel in Deuteros contains configurations to export peptide data into a format that can be read by PyMOL. This is done by generating a `.pml` file that can be dragged into the PyMOL window directly in order to colour the structure in various meaningful ways. 
 
@@ -69,7 +69,7 @@ For `advanced plots`, Deuteros will only output the currently displayed plot, i.
 
 Also, recall that the multiple peptides may exist in the dataset for the same residues, while not every peptide will exhibit a statistically significant uptake difference. In these cases, `red`/`blue` colouration will be applied to a residue as long as it is occupied by at least one peptide. In cases where a residue is found in both a `protected` and `deprotected` peptide simultaneously, the residue will be coloured `green`. 
 
-### Visualisation in Chimera
+## Visualisation in Chimera
 
 Visualisation in Chimera is largely the same as in PyMOL, however as Chimera lacks state buttons as well as the drag-n-drop UI feature, getting `.py` files into Chimera is a bit more manual. 
 
