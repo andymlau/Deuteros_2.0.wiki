@@ -46,4 +46,12 @@ Back-exchange (mean / IQR): 37.6% / 8.0%
 
 All subsequent analysis in the rest of Deuteros, e.g. coverage and global plots, will also use the corrected uptake values. 
 
+## Data tables
 
+Under the `Data Tables` tab, there are two data tables which are relevant to back exchange in Deuteros. 
+
+The `BX: Control` table shows a list of peptides from the `control` state as well as a final column that shows the back exchange percentage calculated for the peptide. 
+
+The `BX: Non-corrected` table contains peptides in `State A` and `State B` which were not found in the `control` state and thus cannot be corrected and have been removed. 
+
+The corrected uptake values replace those which are shown in the different `State A (State)`, `State B (State)`, `States AB (Common)`, `Δ(State B - State A)` and `Filtered Peptides` tables.
