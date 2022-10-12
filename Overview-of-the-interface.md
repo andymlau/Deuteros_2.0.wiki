@@ -24,7 +24,7 @@ For most analysis, the user will need to interact with 5 points:
 
 # 2. Data tabs
 
-XX
+The data tabs allow movement between different facilities in Deuteros, including the main `Kinetics plot` panel, `Global plots` where coverage and differential plots can be generated, `Data Tables` which show the data processed in Deuteros, and `File conversion` which contains a tool for converting between different file types.
 
 
 # 3. Main Panel
