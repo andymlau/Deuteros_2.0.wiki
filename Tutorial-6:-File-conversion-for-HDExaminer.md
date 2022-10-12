@@ -10,6 +10,12 @@ This (short) tutorial will cover how to convert HDExaminer files into the DynamX
 2. Press `browse` and navigate to the HDExaminer file. 
 3. If the `Current Format` and `New Format` are not `HDExaminer` and `DynamX (Cluster)`, set them to these values.
 4. Press `Convert` and `Done!` should be displayed. The converted file is placed in the same directory as the HDExaminer file, with the `_dynamx.csv` suffix. 
+5. In the `Data Import` box, `Browse` to the new `_dynamx.csv` file and import as usual. Give the following settings for import:
+
+![file_converter_import](https://user-images.githubusercontent.com/25254365/195314805-6651a738-4e7d-4de3-81a7-b915000749b6.png)
+
+6. Clicking on an imported peptide will generate the kinetics plot for the peptide.
+![file_converter_imported_ui](https://user-images.githubusercontent.com/25254365/195314941-fbece962-6a92-4904-abe4-a8fb79e0762f.png)
 
 ## HDExaminer vs DynamX Cluster format
 
