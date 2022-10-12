@@ -14,7 +14,11 @@ $bx = (1-\frac{m_{max}-m_{0}}{N\times D_{frac}})\times 100$
 
 Where, $m_{max}$ is the mass of the maximally labelled peptide, $m_{0}$ is the mass of the minimally labelled peptide, $N$ is the max uptake of the peptide and $D_{frac}$ is the deuterium fraction [0-1] in the labelling buffer.
 
-The values of $m_{max}$ and $m_{0}$ are calculated from the cluster file by multiplying the average replicate m/z (center) with the charge state of the peptide.
+The values of $m_{max}$ and $m_{0}$ are calculated from the cluster file by multiplying the average replicate m/z (center) with the charge state (z) of the peptide.
 
-Where $mean(center)$ is the average observed `m/z` across replicates and $z$ is the charge state.
+### Applying back exchange correction
+
+To apply the correction to `State A` and `State B` peptides, we calculate each peptide's $m_{max}$ and $m_{0}$ in a similar fashion to above and then its corrected absolute uptake $DU^{\prime}$ as,
+
+$DU^{\prime} = \frac{m - m_{0}}{m_{100} - m_{0}} \times N$
 
