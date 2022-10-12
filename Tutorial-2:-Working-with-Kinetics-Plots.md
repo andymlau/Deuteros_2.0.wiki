@@ -1,4 +1,4 @@
-### Plotting Kinetics
+# Plotting Kinetics
 
 The `summary box` in the top left of the UI displays useful information about the imported states. It follows the format recommended by XX by including information about peptide redundancy, uptake standard deviation as well as back exchange statistics if applicable. 
 
@@ -14,7 +14,7 @@ The lower portion of the UI houses some configuration options for the kinetics p
 
 ![main_kinetics_options](https://user-images.githubusercontent.com/25254365/194909253-21e175ed-5f22-4fd9-96fb-555cefe6cd43.png)
 
-#### Statistical configurations
+## Statistical configurations
 
 Within the options panel, the `Statistics` sub panel contains some options for the user to select a statistical model to apply to the kinetics data. By default the select model is `Peptide` which refers to the linear model developed and published alongside Deuteros 2.0. 
 
