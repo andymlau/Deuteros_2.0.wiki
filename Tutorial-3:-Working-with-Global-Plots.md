@@ -87,6 +87,22 @@ The butterfly plot is another differential plot style that was inherited from Dy
 
 A number of plotting styles are also available for non-statistically treated data. These are available under `plot type` when `Statistics` is set to `None`. These are different variations of `woods` and `butterfly` plots which display either single or differential states on their respective axes, without applying coloration for significance classification. 
 
+### Woods Double with no statistics
+`Statistics`: `None`, `Plot type`: `Woods Double`
+![global_none_woods_double](https://user-images.githubusercontent.com/25254365/195316894-1a2af81a-1f35-48f1-bf23-518af91302d6.png)
+
+### Butterfly Double with no statistics
+`Statistics`: `None`, `Plot type`: `Butterfly Double`
+![global_none_butterfly_double](https://user-images.githubusercontent.com/25254365/195317021-b9d0fa36-dc78-4c60-907f-803fe3f18e4d.png)
+
+### Woods Differential with no statistics
+`Statistics`: `None`, `Plot type`: `Woods Differential`
+![global_none_woods_differential](https://user-images.githubusercontent.com/25254365/195317043-65138c37-3a6e-4f21-ad49-eab1a2ce4c89.png)
+
+### Butterfly Differential with no statistics
+`Statistics`: `None`, `Plot type`: `Butterfly Differential`
+![global_none_butterfly_differential](https://user-images.githubusercontent.com/25254365/195317060-1639cd97-6062-4a4c-bade-9a33cbed18cb.png)
+
 ## Highlighting regions
 
 The `Highlight` text box allows users to highlight specific regions of plots. This is available for `Woods` plots only, as this is the only plot type that uses residue numbering along the x-axis. This is useful for displaying areas significant to the perturbed state, or to highlight transmembrane regions in membrane proteins for example. 
