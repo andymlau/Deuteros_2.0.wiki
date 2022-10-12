@@ -1,4 +1,4 @@
-In version 2.3.1, we added a facility to Deuteros that expanded its analysis to HDExaminer files. 
+In version 2.3.1, we added a facility to Deuteros that expanded its analysis to HDExaminer files. A web-based [Colab notebook](https://github.com/andymlau/File-conversion-for-HDX) is also available. 
 
 This (short) tutorial will cover how to convert HDExaminer files into the DynamX cluster format for input into Deuteros, as well as explain how the conversion is done for transparency.
 
