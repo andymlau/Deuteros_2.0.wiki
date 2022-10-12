@@ -1,7 +1,7 @@
-### Prerequisites
+# Prerequisites
 A copy of the XylE example data can be found in the repository in example_data/XylE_cluster_example.csv.
 
-### Importing Data
+# Importing Data
 
 1. Browse to XylE_cluster_example.csv. `XYLE_ECOLI` will automatically be selected. 
 2. Set `State A` to the wild-type/reference state by selecting `XylE WT`
